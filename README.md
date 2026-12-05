@@ -66,11 +66,8 @@ I'm currently at the learning stage, building strong fundamentals before moving 
 | **NotebookLM** | Summarizing notes and turning study material into quick revision |
 | **GitHub Copilot** | Getting code suggestions while I practice programming |
 | **Notion AI** | Organizing notes and planning my study schedule |
-| **Google AI Studio** | Experimenting with AI models and prompts |
 | **Microsoft Copilot** | Quick answers and help with documents and assignments |
-| **QuillBot** | Paraphrasing and improving my writing |
 | **Napkin AI** | Turning text into simple diagrams and visuals |
-| **Photomath** | Checking steps for math problems and understanding methods |
 
 ## 💡 How I Use AI
 
